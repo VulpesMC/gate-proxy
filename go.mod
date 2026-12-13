@@ -11,7 +11,7 @@ require (
 	github.com/robinbraemer/event v0.1.1
 	go.minekube.com/brigodier v0.0.2
 	go.minekube.com/common v0.4.0
-	go.minekube.com/gate v0.84.0
+	go.minekube.com/gate v0.84.4
 	google.golang.org/grpc v1.86.0
 	google.golang.org/protobuf v1.36.12
 )
@@ -76,7 +76,7 @@ require (
 	github.com/zyedidia/generic v1.2.1 // indirect
 	go.minekube.com/connect v0.6.3-0.20260803141147-8001cda93b1d // indirect
 	go.minekube.com/geyserlite v0.7.6 // indirect
-	go.minekube.com/vialite v0.3.12 // indirect
+	go.minekube.com/vialite v0.3.13 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/contrib/instrumentation/host v0.72.0 // indirect
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.72.0 // indirect
